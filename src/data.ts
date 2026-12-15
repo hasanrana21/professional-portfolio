@@ -116,7 +116,7 @@ export const solving: { name: string; handle: string; href: string; live: boolea
   // live: true = numbers load automatically on the deployed site. Coding Ninjas has no public API, so fill its values by hand (or leave null to hide the tiles).
   { name: "LeetCode", handle: "hasan_rana", href: "https://leetcode.com/u/hasan_rana/", live: true, stats: [["Solved", null], ["Contest rating", null], ["Best streak", null]] },
   { name: "Codeforces", handle: "hasanrana_21", href: "https://codeforces.com/profile/hasanrana_21", live: true, stats: [["Rating", null], ["Max rating", null], ["Rank", null]] },
-  { name: "Coding Ninjas", handle: "Code360 profile", href: "https://www.naukri.com/code360/profile/1cce4fb1-fea9-4762-9890-2d19fc484511", live: false, stats: [["Solved", null], ["Level", null], ["Badges", null]] },
+  { name: "Coding Ninjas", handle: "Code360 profile", href: "https://www.naukri.com/code360/profile/1cce4fb1-fea9-4762-9890-2d19fc484511", live: true, stats: [["Solved", null], ["Level", null], ["Badges", null]] },
 ];
 
 export const writing = [
