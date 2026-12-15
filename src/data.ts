@@ -45,11 +45,11 @@ export const experience = [
     place: "Remote",
     period: "Sep 2023 – Present",
     points: [
-      "Build and maintain Vue.js (Vue 2/3, Pinia) real-estate applications, including the My Broker Cloud platform.",
-      "Develop reusable component patterns and improve application performance.",
+      "Architected and scaled production-grade real-estate web applications using Vue.js (Vue 2/3, Pinia), focusing on reusable component patterns, responsive UI, and optimal runtime performance.",
+      "Drove architectural decisions across the frontend, establishing code standards and scalability guidelines adopted by the engineering team.",
       "Work cross-functionally with product and backend teams to ship features.",
-      "Established code standards that were adopted by the team.",
-      "Run R&D and introduce AI-driven development workflows.",
+      "Collaborated cross-functionally with product and backend teams to turn ambiguous business requirements into robust, user-centric features, owning them from solution design through release.",
+      "Led technical R&D and AI-driven development workflows, evaluating tools to accelerate delivery and resolve complex frontend bottlenecks.",
     ],
   },
   {
@@ -58,10 +58,9 @@ export const experience = [
     place: "Remote",
     period: "May 2022 – Jul 2022",
     points: [
-      "Led the frontend of a secure loan-provisioning / buy-now-pay-later application using React.js, Next.js and Redux.",
-      "Defined project structure, design and workflows for the frontend.",
-      "Implemented multi-language support with react-i18next.",
-      "Worked with backend engineers on API payloads and error handling for financial workflows.",
+      "Led frontend architecture and execution of a secure loan-provisioning (buy-now-pay-later) web application using React.js, Next.js, and Redux.",
+      "Defined the core structure, design, and user workflows, delivering a high-performance, responsive interface with multi-language support using react-i18next.",
+      "Partnered with backend engineers to design optimized REST API payloads, ensuring reliable data synchronization and clear error handling across financial workflows.",
     ],
   },
   {
@@ -70,9 +69,9 @@ export const experience = [
     place: "Dhaka",
     period: "Jan 2022 – Aug 2023",
     points: [
-      "Built features for Quantibly, an NGO SaaS platform in Vue.js: employee history, dynamic reporting and board member management.",
-      "Collaborated with UI/UX designers and backend developers.",
-      "Tested, debugged (Chrome DevTools) and refactored existing code.",
+      "Designed and developed core modules for Quantibly, an NGO SaaS platform: employee history management, dynamic reporting, and board member management.",
+      "Worked with UI/UX designers and backend teams to build responsive, accessible, high-performance interfaces from design specs.",
+      "Performed testing, debugging (Chrome DevTools), and refactoring, resolving UI issues to keep the production environment stable.",
     ],
   },
 ];
